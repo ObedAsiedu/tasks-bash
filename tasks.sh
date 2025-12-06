@@ -1,0 +1,11 @@
+#!/bin/bash
+echo $(hostname)
+echo $(lsb_release -a) 
+echo $(uptime) 
+echo $(uname -r) 
+echo $(lscpu)
+echo $(free -h)
+echo $(ip a)
+echo $(df -h)
+echo $(df -t)
+echo $(tail -n 5 /var/log/syslog | grep -i "error")
